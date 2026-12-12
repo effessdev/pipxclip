@@ -1,6 +1,6 @@
-> Note: This app only copies context. To read diffs from your clipboard and apply them with a single click, try **ReptClip for VS Code**:
->
-> - [ReptClip for VS Code GitHub Repository](https://github.com/effessdev/reptclip-vscode)
+> [!WARNING]
+> This project was deprecated and replaced with **ReptClip** (VS Code Extension):
+> - [ReptClip GitHub Repository](https://github.com/effessdev/reptclip)
 > - [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=effessdev.reptclip-for-vscode)
 > - [Open VSX Registry](https://open-vsx.org/extension/effessdev/reptclip-for-vscode)
 
